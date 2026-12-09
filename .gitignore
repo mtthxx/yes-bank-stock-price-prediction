@@ -1,0 +1,11 @@
+# Python / macOS
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Optional local exports
+*.html

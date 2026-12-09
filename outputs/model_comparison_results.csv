@@ -1,0 +1,6 @@
+Model,Base_Test_RMSE,Tuned_Train_R2,Tuned_Test_RMSE,Tuned_Test_MAE,Tuned_Test_R2,Tuned_Test_Adj_R2,Tuned_Test_MAPE_%,Best_Params
+ElasticNet Regression,96.34,0.9971,14.35,9.33,0.9875,0.9854,8.18,"{'model__alpha': 0.005, 'model__l1_ratio': 0.5}"
+Ridge Regression,21.41,0.9972,14.56,9.44,0.9871,0.985,8.06,{'model__alpha': 1.0}
+Linear Regression,15.68,0.9971,15.68,9.64,0.985,0.9826,8.26,Default OLS
+Gradient Boosting,18.46,0.9996,16.19,11.6,0.984,0.9815,10.52,"{'learning_rate': 0.1, 'max_depth': 2, 'n_estimators': 200}"
+Random Forest,20.67,0.9986,20.67,14.09,0.974,0.9698,12.05,"{'max_depth': None, 'min_samples_leaf': 1, 'n_estimators': 100}"
